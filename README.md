@@ -31,7 +31,7 @@ Aplicație web pentru jocul de Canasta cu piese, jucabilă local (offline, cu bo
 
 ## Diagarme:
 
-# Flow:
+### Flow:
 
 ![Alegere mod joc](imagini/flow1.png)
 

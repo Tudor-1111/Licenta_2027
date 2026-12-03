@@ -35,7 +35,7 @@ export function PiesaBoard({ piesa, blocata })
             style={style}
             {...(blocata ? {} : listeners)}
             {...(blocata ? {} : attributes)}
-            className={`piesa-board ${determinaClasaCuloare()}`}>
+            className={`piesa-board ${determinaClasaCuloare()} ${blocata ? 'blocata' : ''}`}>
             {piesa.valoare}
         </div>
     );

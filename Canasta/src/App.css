@@ -100,3 +100,34 @@
     color: #888;
     cursor: not-allowed;
 }
+
+.mesaj-joc {
+    margin: 10px auto;
+    padding: 8px 14px;
+    max-width: 500px;
+    background-color: rgba(255, 215, 0, 0.15);
+    border: 1px solid #ffd700;
+    border-radius: 6px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.rezultat-runda {
+    margin: 20px auto;
+    padding: 15px;
+    max-width: 600px;
+    background-color: #143316;
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+}
+
+.rezultat-runda table {
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+.rezultat-runda th,
+.rezultat-runda td {
+    padding: 6px 12px;
+    border-bottom: 1px solid #2e5c32;
+}
